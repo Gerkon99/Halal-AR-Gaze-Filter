@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1483821340.svg)](https://doi.org/10.5281/zenodo.24901029)
 
 # Halal AR Gaze Filter — Smart Glasses for Modesty (Open Source)
 
